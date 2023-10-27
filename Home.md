@@ -1,4 +1,4 @@
-# Pups Bot Wiki
+# Farbot Bot Wiki
 # BETA !
 
 Developed by Pupariaa in JavaScript, this bot primarily uses Bancho's IRC and the Osu! v1 API.
